@@ -8,12 +8,14 @@
 
 Já tem o launcher? Não precisa baixar de novo: é só abrir (ele mesmo se atualiza).
 
-**Versão atual:** 0.4.1 (build 249, 2026-12-26 14:01)
+**Versão atual:** 0.4.2 (build 252, 2026-12-26 18:32)
 
-Arquivos do jogo protegidos e launcher fácil de achar.
-- Os arquivos do jogo agora vêm criptografados: só o launcher instala e o jogo abre
-- Esta atualização baixa o jogo inteiro de novo uma vez (~550 MB); as próximas voltam a ser pequenas
-- O launcher vai junto em toda versão, com link fixo no topo da página de downloads
+Rei do Céu na Rede Local, launcher novo e ajustes.
+- Rei do Céu agora na Rede Local (corrida entre os jogadores, largada quando todos estão prontos)
+- Fratix Launcher novo: visual novo, procura atualização bem mais rápido, JOGAR liberado na hora e atalho na área de trabalho
+- F11 liga/desliga a tela cheia
+- Pedras do mapa no mesmo padrão visual (fundo da ilha, estalactites, lobby)
+- Animação do Zeph na escolha de personagem corrigida
 
 ---
 Fratix Interactive. O launcher baixa os arquivos do jogo; não é preciso baixar mais nada desta página.
