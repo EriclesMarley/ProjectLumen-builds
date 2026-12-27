@@ -1,12 +1,12 @@
 {
   "format": 1,
   "game": "Projeto Lumen",
-  "version": "0.4.2",
-  "build": 252,
-  "commit": "e36ebe3",
+  "version": "0.4.3",
+  "build": 256,
+  "commit": "31a39f0",
   "channel": "teste",
-  "date": "2026-12-26 18:32",
-  "notes": "Rei do Céu na Rede Local, launcher novo e ajustes.\n- Rei do Céu agora na Rede Local (corrida entre os jogadores, largada quando todos estão prontos)\n- Fratix Launcher novo: visual novo, procura atualização bem mais rápido, JOGAR liberado na hora e atalho na área de trabalho\n- F11 liga/desliga a tela cheia\n- Pedras do mapa no mesmo padrão visual (fundo da ilha, estalactites, lobby)\n- Animação do Zeph na escolha de personagem corrigida",
+  "date": "2026-12-26 22:45",
+  "notes": "Launcher novo (v5).\n- Os jogos instalados se atualizam sozinhos quando sai versão nova (dá para desligar na engrenagem)\n- Procura atualização sem pegar cópia velha e tenta de novo quando o GitHub demora\n- Adventurer, o outro jogo da Fratix, já aparece para instalar",
   "godot": "4.7.2",
   "encrypted": true,
   "min_launcher": 1,
@@ -24,8 +24,8 @@
         {
           "path": "ProjectLumen.pck",
           "size": 49083884,
-          "sha256": "0c500a0108de945b872a0cbef5c8e12875c70abbff8bea1e9d379cbd0bc3c00e",
-          "url": "https://github.com/EriclesMarley/ProjectLumen-builds/releases/download/v0.4.2-b252/ProjectLumen.pck"
+          "sha256": "cd92e85cebe295b3a1faabbfe3109c15d960693a8bac170deaf6da3c04b08b58",
+          "url": "https://github.com/EriclesMarley/ProjectLumen-builds/releases/download/v0.4.3-b256/ProjectLumen.pck"
         },
         {
           "path": "lumen_objetos.pck",
@@ -43,11 +43,11 @@
     }
   },
   "launcher": {
-    "version": 4,
+    "version": 5,
     "windows": {
-      "url": "https://github.com/EriclesMarley/ProjectLumen-builds/releases/download/v0.4.2-b252/ProjectLumenLauncher.exe",
-      "sha256": "df817913c8ae53426d5888bf5c8de6059277ec5a4a1333f933fc2347c4fe5cab",
-      "size": 114844664
+      "url": "https://github.com/EriclesMarley/ProjectLumen-builds/releases/download/v0.4.3-b256/ProjectLumenLauncher.exe",
+      "sha256": "bf2481f79ec3eadf234fadbe71f4bb1326623581799d15d501920d6c8f8c980b",
+      "size": 114846952
     }
   }
 }
