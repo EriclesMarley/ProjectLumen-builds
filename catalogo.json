@@ -4,7 +4,8 @@
       "id": "adventurer",
       "name": "ADVENTURER",
       "tag": "RPG de ação 3D em estilo anime",
-      "desc": "Explore a vila, aceite missões na guilda e desça por uma masmorra que muda de forma. Lute de boxe ou capoeira, sozinho ou com amigos."
+      "desc": "Explore a vila, aceite missões na guilda e desça por uma masmorra que muda de forma. Lute de boxe ou capoeira, sozinho ou com amigos.",
+      "manifest_url": "https://github.com/Successor77/Adventurer-builds/releases/latest/download/version.json"
     }
   ]
 }
