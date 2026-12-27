@@ -1,12 +1,12 @@
 {
   "format": 1,
   "game": "Projeto Lumen",
-  "version": "0.4.3",
-  "build": 256,
-  "commit": "31a39f0",
+  "version": "0.4.4",
+  "build": 257,
+  "commit": "5452679",
   "channel": "teste",
-  "date": "2026-12-26 22:45",
-  "notes": "Launcher novo (v5).\n- Os jogos instalados se atualizam sozinhos quando sai versão nova (dá para desligar na engrenagem)\n- Procura atualização sem pegar cópia velha e tenta de novo quando o GitHub demora\n- Adventurer, o outro jogo da Fratix, já aparece para instalar",
+  "date": "2026-12-27 07:54",
+  "notes": "Ícones novos.\n- O jogo agora tem o rosto da Lumen no ícone\n- O launcher (v6) tem o ícone da Lumen com o nome do jogo\n- O atalho do jogo criado pelo launcher usa o ícone do jogo",
   "godot": "4.7.2",
   "encrypted": true,
   "min_launcher": 1,
@@ -17,37 +17,37 @@
       "files": [
         {
           "path": "ProjectLumen.exe",
-          "size": 84964864,
-          "sha256": "891d8f3414fca9d2d09afa178637c926f681481a0a1095c38ab1d1df9164e238",
-          "url": "https://github.com/EriclesMarley/ProjectLumen-builds/releases/download/v0.4.1-b249/ProjectLumen.exe"
+          "size": 85105152,
+          "sha256": "23f2a40cc8ee1e0e133a519ce0c8328d968204d2583c9714dd8b41a63fad2431",
+          "url": "https://github.com/EriclesMarley/ProjectLumen-builds/releases/download/v0.4.4-b257/ProjectLumen.exe"
         },
         {
           "path": "ProjectLumen.pck",
-          "size": 49083884,
-          "sha256": "cd92e85cebe295b3a1faabbfe3109c15d960693a8bac170deaf6da3c04b08b58",
-          "url": "https://github.com/EriclesMarley/ProjectLumen-builds/releases/download/v0.4.3-b256/ProjectLumen.pck"
+          "size": 50147404,
+          "sha256": "e595ce7c10f716e71c068fecd2cfa634c4fb28e2bb03b0671b7f3908ce7d525f",
+          "url": "https://github.com/EriclesMarley/ProjectLumen-builds/releases/download/v0.4.4-b257/ProjectLumen.pck"
         },
         {
           "path": "lumen_objetos.pck",
-          "size": 209900756,
-          "sha256": "96c71ad81b5f2f94169f35d86043e2dfdeca86a7f3009db7ccce0d423acd3c56",
-          "url": "https://github.com/EriclesMarley/ProjectLumen-builds/releases/download/v0.4.2-b252/lumen_objetos.pck"
+          "size": 210559032,
+          "sha256": "115b61aa85442bac0e794560953f259feeeea4a39f532e7c509ec11506454de9",
+          "url": "https://github.com/EriclesMarley/ProjectLumen-builds/releases/download/v0.4.4-b257/lumen_objetos.pck"
         },
         {
           "path": "lumen_personagens.pck",
-          "size": 212038612,
-          "sha256": "5c6144d33538399a95a6862820d49789afddf48bf82be183185e967596e109ef",
-          "url": "https://github.com/EriclesMarley/ProjectLumen-builds/releases/download/v0.4.2-b252/lumen_personagens.pck"
+          "size": 212696888,
+          "sha256": "37ae88cb1384e6a791c1a531631c2b5013feec5baa34f66554f05de1b1b1a773",
+          "url": "https://github.com/EriclesMarley/ProjectLumen-builds/releases/download/v0.4.4-b257/lumen_personagens.pck"
         }
       ]
     }
   },
   "launcher": {
-    "version": 5,
+    "version": 6,
     "windows": {
-      "url": "https://github.com/EriclesMarley/ProjectLumen-builds/releases/download/v0.4.3-b256/ProjectLumenLauncher.exe",
-      "sha256": "bf2481f79ec3eadf234fadbe71f4bb1326623581799d15d501920d6c8f8c980b",
-      "size": 114846952
+      "url": "https://github.com/EriclesMarley/ProjectLumen-builds/releases/download/v0.4.4-b257/ProjectLumenLauncher.exe",
+      "sha256": "61f2b44b95fb62455e522e4b1a51cd992ea2cf8c4b7e8362ca8617823279c545",
+      "size": 115873720
     }
   }
 }
