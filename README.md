@@ -8,14 +8,12 @@
 
 Já tem o launcher? Não precisa baixar de novo: é só abrir (ele mesmo se atualiza).
 
-**Versão atual:** 0.4.2 (build 252, 2026-12-26 18:32)
+**Versão atual:** 0.4.3 (build 256, 2026-12-26 22:45)
 
-Rei do Céu na Rede Local, launcher novo e ajustes.
-- Rei do Céu agora na Rede Local (corrida entre os jogadores, largada quando todos estão prontos)
-- Fratix Launcher novo: visual novo, procura atualização bem mais rápido, JOGAR liberado na hora e atalho na área de trabalho
-- F11 liga/desliga a tela cheia
-- Pedras do mapa no mesmo padrão visual (fundo da ilha, estalactites, lobby)
-- Animação do Zeph na escolha de personagem corrigida
+Launcher novo (v5).
+- Os jogos instalados se atualizam sozinhos quando sai versão nova (dá para desligar na engrenagem)
+- Procura atualização sem pegar cópia velha e tenta de novo quando o GitHub demora
+- Adventurer, o outro jogo da Fratix, já aparece para instalar
 
 ---
 Fratix Interactive. O launcher baixa os arquivos do jogo; não é preciso baixar mais nada desta página.
