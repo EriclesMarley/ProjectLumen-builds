@@ -8,12 +8,12 @@
 
 Já tem o launcher? Não precisa baixar de novo: é só abrir (ele mesmo se atualiza).
 
-**Versão atual:** 0.4.3 (build 256, 2026-12-26 22:45)
+**Versão atual:** 0.4.4 (build 257, 2026-12-27 07:54)
 
-Launcher novo (v5).
-- Os jogos instalados se atualizam sozinhos quando sai versão nova (dá para desligar na engrenagem)
-- Procura atualização sem pegar cópia velha e tenta de novo quando o GitHub demora
-- Adventurer, o outro jogo da Fratix, já aparece para instalar
+Ícones novos.
+- O jogo agora tem o rosto da Lumen no ícone
+- O launcher (v6) tem o ícone da Lumen com o nome do jogo
+- O atalho do jogo criado pelo launcher usa o ícone do jogo
 
 ---
 Fratix Interactive. O launcher baixa os arquivos do jogo; não é preciso baixar mais nada desta página.
