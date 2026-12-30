@@ -8,12 +8,14 @@
 
 Já tem o launcher? Não precisa baixar de novo: é só abrir (ele mesmo se atualiza).
 
-**Versão atual:** 0.4.5 (build 259, 2026-12-29 21:46)
+**Versão atual:** 0.4.6 (build 263, 2026-12-30 12:09)
 
-Launcher novo (v7).
-- O Fratix Launcher voltou a ter o ícone da Fratix (ele é dos dois jogos)
-- Cada jogo tem o próprio ícone na barra lateral, na lista de jogos e no atalho da área de trabalho
-- Adventurer com ícone novo
+- F11 (tela cheia) funcionando em qualquer tela, inclusive na partida.
+- Cristais de energia e orbes do Rei do Ceu somem para todos quando alguem pega (rede e bots).
+- Correntes de vento novas: fios finos com aura branca, sem cobrir a tela.
+- Perfil > Estatisticas: grafico hexagonal com a sua forca e metricas.
+- Animacoes da escolha de personagem mais naturais: sem giros bruscos, transicoes suaves, bracos e armas fora do corpo.
+- Launcher: notas da atualizacao mais visiveis e pagina de cada jogo lida do proprio jogo.
 
 ---
 Fratix Interactive. O launcher baixa os arquivos do jogo; não é preciso baixar mais nada desta página.
