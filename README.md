@@ -8,12 +8,12 @@
 
 Já tem o launcher? Não precisa baixar de novo: é só abrir (ele mesmo se atualiza).
 
-**Versão atual:** 0.4.4 (build 257, 2026-12-27 07:54)
+**Versão atual:** 0.4.5 (build 259, 2026-12-29 21:46)
 
-Ícones novos.
-- O jogo agora tem o rosto da Lumen no ícone
-- O launcher (v6) tem o ícone da Lumen com o nome do jogo
-- O atalho do jogo criado pelo launcher usa o ícone do jogo
+Launcher novo (v7).
+- O Fratix Launcher voltou a ter o ícone da Fratix (ele é dos dois jogos)
+- Cada jogo tem o próprio ícone na barra lateral, na lista de jogos e no atalho da área de trabalho
+- Adventurer com ícone novo
 
 ---
 Fratix Interactive. O launcher baixa os arquivos do jogo; não é preciso baixar mais nada desta página.
