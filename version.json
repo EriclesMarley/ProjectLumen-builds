@@ -1,12 +1,12 @@
 {
   "format": 1,
   "game": "Projeto Lumen",
-  "version": "0.4.4",
-  "build": 257,
-  "commit": "5452679",
+  "version": "0.4.5",
+  "build": 259,
+  "commit": "d333fa0",
   "channel": "teste",
-  "date": "2026-12-27 07:54",
-  "notes": "Ícones novos.\n- O jogo agora tem o rosto da Lumen no ícone\n- O launcher (v6) tem o ícone da Lumen com o nome do jogo\n- O atalho do jogo criado pelo launcher usa o ícone do jogo",
+  "date": "2026-12-29 21:46",
+  "notes": "Launcher novo (v7).\n- O Fratix Launcher voltou a ter o ícone da Fratix (ele é dos dois jogos)\n- Cada jogo tem o próprio ícone na barra lateral, na lista de jogos e no atalho da área de trabalho\n- Adventurer com ícone novo",
   "godot": "4.7.2",
   "encrypted": true,
   "min_launcher": 1,
@@ -24,8 +24,8 @@
         {
           "path": "ProjectLumen.pck",
           "size": 50147404,
-          "sha256": "e595ce7c10f716e71c068fecd2cfa634c4fb28e2bb03b0671b7f3908ce7d525f",
-          "url": "https://github.com/EriclesMarley/ProjectLumen-builds/releases/download/v0.4.4-b257/ProjectLumen.pck"
+          "sha256": "ace4b89b42739409a16bbe18f8ecb00969368a2a37342510e5bd329dcf8c229f",
+          "url": "https://github.com/EriclesMarley/ProjectLumen-builds/releases/download/v0.4.5-b259/ProjectLumen.pck"
         },
         {
           "path": "lumen_objetos.pck",
@@ -43,11 +43,11 @@
     }
   },
   "launcher": {
-    "version": 6,
+    "version": 7,
     "windows": {
-      "url": "https://github.com/EriclesMarley/ProjectLumen-builds/releases/download/v0.4.4-b257/ProjectLumenLauncher.exe",
-      "sha256": "61f2b44b95fb62455e522e4b1a51cd992ea2cf8c4b7e8362ca8617823279c545",
-      "size": 115873720
+      "url": "https://github.com/EriclesMarley/ProjectLumen-builds/releases/download/v0.4.5-b259/ProjectLumenLauncher.exe",
+      "sha256": "de4964ba64cd739192aa2ff471193c260b6f5722eefc8bd56476588b4eb8b610",
+      "size": 115922256
     }
   }
 }
