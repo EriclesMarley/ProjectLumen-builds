@@ -8,14 +8,14 @@
 
 Já tem o launcher? Não precisa baixar de novo: é só abrir (ele mesmo se atualiza).
 
-**Versão atual:** 0.4.6 (build 263, 2026-12-30 12:09)
+**Versão atual:** 0.4.7 (build 268, 2026-12-31 12:13)
 
-- F11 (tela cheia) funcionando em qualquer tela, inclusive na partida.
-- Cristais de energia e orbes do Rei do Ceu somem para todos quando alguem pega (rede e bots).
-- Correntes de vento novas: fios finos com aura branca, sem cobrir a tela.
-- Perfil > Estatisticas: grafico hexagonal com a sua forca e metricas.
-- Animacoes da escolha de personagem mais naturais: sem giros bruscos, transicoes suaves, bracos e armas fora do corpo.
-- Launcher: notas da atualizacao mais visiveis e pagina de cada jogo lida do proprio jogo.
+- Animacoes da escolha de personagem revistas, uma por uma: movimentos mais naturais (bracos em arco, respiracao, tronco acompanhando, trocas sem corte).
+- Lumen: descanso tranquilo, sem o cajado girando na frente do rosto.
+- Raya: bracos relaxados no descanso, sem estalos no antebraco e na pegada da espada.
+- Kaelgorn: espada sem estalos, descanso em pe com a espada fincada, bracos fora do peitoral.
+- Zeph: rifle desce pela frente sem estalar; entrar e sair do equilibrar sem pulo.
+- Perfil > Estatisticas: painel escuro para ler melhor.
 
 ---
 Fratix Interactive. O launcher baixa os arquivos do jogo; não é preciso baixar mais nada desta página.
