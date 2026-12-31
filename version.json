@@ -1,12 +1,12 @@
 {
   "format": 1,
   "game": "Projeto Lumen",
-  "version": "0.4.6",
-  "build": 263,
-  "commit": "24a5f42",
+  "version": "0.4.7",
+  "build": 268,
+  "commit": "c89c292",
   "channel": "teste",
-  "date": "2026-12-30 12:09",
-  "notes": "- F11 (tela cheia) funcionando em qualquer tela, inclusive na partida.\n- Cristais de energia e orbes do Rei do Ceu somem para todos quando alguem pega (rede e bots).\n- Correntes de vento novas: fios finos com aura branca, sem cobrir a tela.\n- Perfil > Estatisticas: grafico hexagonal com a sua forca e metricas.\n- Animacoes da escolha de personagem mais naturais: sem giros bruscos, transicoes suaves, bracos e armas fora do corpo.\n- Launcher: notas da atualizacao mais visiveis e pagina de cada jogo lida do proprio jogo.",
+  "date": "2026-12-31 12:13",
+  "notes": "- Animacoes da escolha de personagem revistas, uma por uma: movimentos mais naturais (bracos em arco, respiracao, tronco acompanhando, trocas sem corte).\n- Lumen: descanso tranquilo, sem o cajado girando na frente do rosto.\n- Raya: bracos relaxados no descanso, sem estalos no antebraco e na pegada da espada.\n- Kaelgorn: espada sem estalos, descanso em pe com a espada fincada, bracos fora do peitoral.\n- Zeph: rifle desce pela frente sem estalar; entrar e sair do equilibrar sem pulo.\n- Perfil > Estatisticas: painel escuro para ler melhor.",
   "godot": "4.7.2",
   "encrypted": true,
   "min_launcher": 1,
@@ -23,9 +23,9 @@
         },
         {
           "path": "ProjectLumen.pck",
-          "size": 50161996,
-          "sha256": "9f906b530ed3dd352c2c4db2f2b58cf27afd0921d54b71ebbb9941aa0b253549",
-          "url": "https://github.com/EriclesMarley/ProjectLumen-builds/releases/download/v0.4.6-b263/ProjectLumen.pck"
+          "size": 50176812,
+          "sha256": "c3da1fc201d8884ea4ca89f483e3c11e59cc5bb8e2e81a563b9641e7f614ce0a",
+          "url": "https://github.com/EriclesMarley/ProjectLumen-builds/releases/download/v0.4.7-b268/ProjectLumen.pck"
         },
         {
           "path": "lumen_objetos.pck",
@@ -45,8 +45,8 @@
   "launcher": {
     "version": 8,
     "windows": {
-      "url": "https://github.com/EriclesMarley/ProjectLumen-builds/releases/download/v0.4.6-b263/ProjectLumenLauncher.exe",
-      "sha256": "b8a1ac471769e44cf54a5ed4821e28a6a0f7f910e22790973fa8c3ffd363e720",
+      "url": "https://github.com/EriclesMarley/ProjectLumen-builds/releases/download/v0.4.7-b268/ProjectLumenLauncher.exe",
+      "sha256": "982b568a4f5588990dd6a6b006257c109df130f15777b1e998d35037edf7ad3f",
       "size": 115919200
     }
   }
